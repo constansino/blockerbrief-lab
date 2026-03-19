@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlockerBrief Lab</title>
+    <meta
+      name="description"
+      content="BlockerBrief Lab turns a messy project blocker into an unblock plan, decision ask, risk note, and a forwardable update."
+    />
+    <meta property="og:title" content="BlockerBrief Lab" />
+    <meta
+      property="og:description"
+      content="Clarify the blocker, the unblock move, and the clean message to send next."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Unblock stalled delivery fast</p>
+          <h1>BlockerBrief Lab</h1>
+          <p class="hero-text">
+            Turn a vague blocker into a sharper unblock plan, a clear decision
+            request, a risk note, and a client-safe follow-up message.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Useful for</p>
+          <ul>
+            <li>approval delays</li>
+            <li>scope confusion</li>
+            <li>handoff gaps</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the blocker, the impact, and what needs to move.</p>
+          </div>
+
+          <form id="briefForm">
+            <label>
+              Project or engagement
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Retention design sprint"
+              />
+            </label>
+
+            <label>
+              Main blocker
+              <input
+                id="blocker"
+                name="blocker"
+                type="text"
+                placeholder="Client feedback is split across three channels"
+              />
+            </label>
+
+            <label>
+              Open items
+              <textarea
+                id="items"
+                name="items"
+                rows="6"
+                placeholder="Approve homepage hero&#10;Confirm offer headline&#10;Lock testimonial selection&#10;Sign off mobile layout"
+              ></textarea>
+            </label>
+
+            <label>
+              What decision is needed?
+              <input
+                id="decision"
+                name="decision"
+                type="text"
+                placeholder="Choose one final reviewer and one feedback thread"
+              />
+            </label>
+
+            <label>
+              What gets hurt if this stays blocked?
+              <input
+                id="impact"
+                name="impact"
+                type="text"
+                placeholder="Launch timing slips and revision cycles stack up"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Blocker Brief</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy any block into email, Slack, Notion, or a project note.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Unblock Plan</h3>
+                <button data-copy="plan">Copy</button>
+              </div>
+              <pre id="plan"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Decision Ask</h3>
+                <button data-copy="ask">Copy</button>
+              </div>
+              <pre id="ask"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Note</h3>
+                <button data-copy="risk">Copy</button>
+              </div>
+              <pre id="risk"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Follow-up Message</h3>
+                <button data-copy="message">Copy</button>
+              </div>
+              <pre id="message"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
